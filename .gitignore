@@ -1,0 +1,11 @@
+Tenfold/Library/
+Tenfold/Temp/
+Tenfold/Obj/
+Tenfold/Logs/
+Tenfold/UserSettings/
+Tenfold/Build/
+*.csproj
+*.sln
+*.slnx
+__pycache__/
+.pytest_cache/

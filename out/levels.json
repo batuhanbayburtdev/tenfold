@@ -1,0 +1,604 @@
+{
+ "levels": [
+  {
+   "id": 1,
+   "nums": [
+    5,
+    5,
+    5,
+    2
+   ],
+   "target": 10,
+   "ops": "+-*/",
+   "int_only": false,
+   "no_neg": false,
+   "difficulty": 24.0,
+   "target_difficulty": 16.0,
+   "ways": 31,
+   "dead_ratio": 0.0,
+   "bot_win": 0.058,
+   "needs_fraction": false,
+   "needs_division": false
+  },
+  {
+   "id": 2,
+   "nums": [
+    8,
+    3,
+    2,
+    3
+   ],
+   "target": 10,
+   "ops": "+-*/",
+   "int_only": false,
+   "no_neg": false,
+   "difficulty": 24.6,
+   "target_difficulty": 18.0,
+   "ways": 54,
+   "dead_ratio": 0.136,
+   "bot_win": 0.0326,
+   "needs_fraction": false,
+   "needs_division": false
+  },
+  {
+   "id": 3,
+   "nums": [
+    9,
+    9,
+    1,
+    9
+   ],
+   "target": 10,
+   "ops": "+-*/",
+   "int_only": false,
+   "no_neg": false,
+   "difficulty": 23.9,
+   "target_difficulty": 20.0,
+   "ways": 27,
+   "dead_ratio": 0.0,
+   "bot_win": 0.0692,
+   "needs_fraction": false,
+   "needs_division": false
+  },
+  {
+   "id": 4,
+   "nums": [
+    4,
+    8,
+    2,
+    4
+   ],
+   "target": 10,
+   "ops": "+-*/",
+   "int_only": false,
+   "no_neg": false,
+   "difficulty": 24.9,
+   "target_difficulty": 22.0,
+   "ways": 54,
+   "dead_ratio": 0.19,
+   "bot_win": 0.0377,
+   "needs_fraction": false,
+   "needs_division": false
+  },
+  {
+   "id": 5,
+   "nums": [
+    7,
+    9,
+    8,
+    6
+   ],
+   "target": 12,
+   "ops": "+-*/",
+   "int_only": false,
+   "no_neg": false,
+   "difficulty": 35.8,
+   "target_difficulty": 36.0,
+   "ways": 46,
+   "dead_ratio": 0.667,
+   "bot_win": 0.0118,
+   "needs_fraction": false,
+   "needs_division": false
+  },
+  {
+   "id": 6,
+   "nums": [
+    3,
+    8,
+    1,
+    2
+   ],
+   "target": 12,
+   "ops": "+-*/",
+   "int_only": false,
+   "no_neg": false,
+   "difficulty": 24.5,
+   "target_difficulty": 18.0,
+   "ways": 84,
+   "dead_ratio": 0.194,
+   "bot_win": 0.0342,
+   "needs_fraction": false,
+   "needs_division": false
+  },
+  {
+   "id": 7,
+   "nums": [
+    1,
+    8,
+    4,
+    1
+   ],
+   "target": 12,
+   "ops": "+-*/",
+   "int_only": false,
+   "no_neg": false,
+   "difficulty": 27.9,
+   "target_difficulty": 28.0,
+   "ways": 41,
+   "dead_ratio": 0.294,
+   "bot_win": 0.0434,
+   "needs_fraction": false,
+   "needs_division": false
+  },
+  {
+   "id": 8,
+   "nums": [
+    3,
+    1,
+    8,
+    6
+   ],
+   "target": 10,
+   "ops": "+-*/",
+   "int_only": false,
+   "no_neg": false,
+   "difficulty": 29.7,
+   "target_difficulty": 30.0,
+   "ways": 54,
+   "dead_ratio": 0.387,
+   "bot_win": 0.0185,
+   "needs_fraction": false,
+   "needs_division": false
+  },
+  {
+   "id": 9,
+   "nums": [
+    2,
+    1,
+    12,
+    9
+   ],
+   "target": 6,
+   "ops": "+-*/",
+   "int_only": false,
+   "no_neg": false,
+   "difficulty": 32.6,
+   "target_difficulty": 32.0,
+   "ways": 51,
+   "dead_ratio": 0.548,
+   "bot_win": 0.0177,
+   "needs_fraction": false,
+   "needs_division": false
+  },
+  {
+   "id": 10,
+   "nums": [
+    2,
+    10,
+    1,
+    9
+   ],
+   "target": 20,
+   "ops": "+-*/",
+   "int_only": true,
+   "no_neg": true,
+   "difficulty": 46.0,
+   "target_difficulty": 46.0,
+   "ways": 17,
+   "dead_ratio": 0.647,
+   "bot_win": 0.0197,
+   "needs_fraction": false,
+   "needs_division": false
+  },
+  {
+   "id": 11,
+   "nums": [
+    3,
+    8,
+    8,
+    5
+   ],
+   "target": 15,
+   "ops": "+-*/",
+   "int_only": false,
+   "no_neg": false,
+   "difficulty": 28.2,
+   "target_difficulty": 28.0,
+   "ways": 48,
+   "dead_ratio": 0.318,
+   "bot_win": 0.0317,
+   "needs_fraction": false,
+   "needs_division": false
+  },
+  {
+   "id": 12,
+   "nums": [
+    8,
+    1,
+    10,
+    7
+   ],
+   "target": 6,
+   "ops": "+-*/",
+   "int_only": false,
+   "no_neg": false,
+   "difficulty": 38.2,
+   "target_difficulty": 38.0,
+   "ways": 37,
+   "dead_ratio": 0.71,
+   "bot_win": 0.01,
+   "needs_fraction": false,
+   "needs_division": false
+  },
+  {
+   "id": 13,
+   "nums": [
+    3,
+    12,
+    6,
+    10
+   ],
+   "target": 20,
+   "ops": "+-*/",
+   "int_only": false,
+   "no_neg": false,
+   "difficulty": 40.0,
+   "target_difficulty": 40.0,
+   "ways": 29,
+   "dead_ratio": 0.694,
+   "bot_win": 0.0075,
+   "needs_fraction": false,
+   "needs_division": false
+  },
+  {
+   "id": 14,
+   "nums": [
+    8,
+    12,
+    1,
+    4
+   ],
+   "target": 6,
+   "ops": "+-*/",
+   "int_only": false,
+   "no_neg": false,
+   "difficulty": 42.1,
+   "target_difficulty": 42.0,
+   "ways": 42,
+   "dead_ratio": 0.581,
+   "bot_win": 0.0226,
+   "needs_fraction": false,
+   "needs_division": true
+  },
+  {
+   "id": 15,
+   "nums": [
+    3,
+    6,
+    4,
+    10
+   ],
+   "target": 18,
+   "ops": "+*/",
+   "int_only": false,
+   "no_neg": false,
+   "difficulty": 56.0,
+   "target_difficulty": 56.0,
+   "ways": 10,
+   "dead_ratio": 0.583,
+   "bot_win": 0.0087,
+   "needs_fraction": false,
+   "needs_division": true
+  },
+  {
+   "id": 16,
+   "nums": [
+    8,
+    13,
+    5,
+    1
+   ],
+   "target": 9,
+   "ops": "+-/",
+   "int_only": false,
+   "no_neg": false,
+   "difficulty": 38.2,
+   "target_difficulty": 38.0,
+   "ways": 38,
+   "dead_ratio": 0.643,
+   "bot_win": 0.0178,
+   "needs_fraction": false,
+   "needs_division": false
+  },
+  {
+   "id": 17,
+   "nums": [
+    12,
+    1,
+    6,
+    2
+   ],
+   "target": 10,
+   "ops": "+-*/",
+   "int_only": false,
+   "no_neg": false,
+   "difficulty": 48.1,
+   "target_difficulty": 48.0,
+   "ways": 12,
+   "dead_ratio": 0.774,
+   "bot_win": 0.0031,
+   "needs_fraction": false,
+   "needs_division": false
+  },
+  {
+   "id": 18,
+   "nums": [
+    9,
+    2,
+    7,
+    3
+   ],
+   "target": 14,
+   "ops": "+-*",
+   "int_only": true,
+   "no_neg": false,
+   "difficulty": 49.6,
+   "target_difficulty": 50.0,
+   "ways": 14,
+   "dead_ratio": 0.75,
+   "bot_win": 0.013,
+   "needs_fraction": false,
+   "needs_division": false
+  },
+  {
+   "id": 19,
+   "nums": [
+    2,
+    6,
+    3,
+    8
+   ],
+   "target": 14,
+   "ops": "-*/",
+   "int_only": true,
+   "no_neg": false,
+   "difficulty": 52.3,
+   "target_difficulty": 52.0,
+   "ways": 8,
+   "dead_ratio": 0.667,
+   "bot_win": 0.0145,
+   "needs_fraction": false,
+   "needs_division": false
+  },
+  {
+   "id": 20,
+   "nums": [
+    1,
+    10,
+    10,
+    2
+   ],
+   "target": 16,
+   "ops": "+-*/",
+   "int_only": false,
+   "no_neg": false,
+   "difficulty": 66.1,
+   "target_difficulty": 66.0,
+   "ways": 4,
+   "dead_ratio": 0.895,
+   "bot_win": 0.0021,
+   "needs_fraction": false,
+   "needs_division": true
+  },
+  {
+   "id": 21,
+   "nums": [
+    2,
+    1,
+    12,
+    9
+   ],
+   "target": 24,
+   "ops": "+-*",
+   "int_only": true,
+   "no_neg": false,
+   "difficulty": 47.2,
+   "target_difficulty": 48.0,
+   "ways": 18,
+   "dead_ratio": 0.727,
+   "bot_win": 0.0156,
+   "needs_fraction": false,
+   "needs_division": false
+  },
+  {
+   "id": 22,
+   "nums": [
+    10,
+    2,
+    9,
+    7
+   ],
+   "target": 14,
+   "ops": "-*/",
+   "int_only": false,
+   "no_neg": true,
+   "difficulty": 58.0,
+   "target_difficulty": 58.0,
+   "ways": 6,
+   "dead_ratio": 0.875,
+   "bot_win": 0.0095,
+   "needs_fraction": false,
+   "needs_division": false
+  },
+  {
+   "id": 23,
+   "nums": [
+    2,
+    6,
+    2,
+    6
+   ],
+   "target": 11,
+   "ops": "+-/",
+   "int_only": false,
+   "no_neg": true,
+   "difficulty": 59.9,
+   "target_difficulty": 60.0,
+   "ways": 7,
+   "dead_ratio": 0.6,
+   "bot_win": 0.0187,
+   "needs_fraction": false,
+   "needs_division": true
+  },
+  {
+   "id": 24,
+   "nums": [
+    12,
+    12,
+    4,
+    5
+   ],
+   "target": 36,
+   "ops": "+-*/",
+   "int_only": true,
+   "no_neg": true,
+   "difficulty": 62.1,
+   "target_difficulty": 62.0,
+   "ways": 3,
+   "dead_ratio": 0.786,
+   "bot_win": 0.0064,
+   "needs_fraction": false,
+   "needs_division": false
+  },
+  {
+   "id": 25,
+   "nums": [
+    9,
+    9,
+    9,
+    2
+   ],
+   "target": 16,
+   "ops": "+-*/",
+   "int_only": false,
+   "no_neg": false,
+   "difficulty": 76.3,
+   "target_difficulty": 76.0,
+   "ways": 1,
+   "dead_ratio": 0.9,
+   "bot_win": 0.0015,
+   "needs_fraction": false,
+   "needs_division": true
+  },
+  {
+   "id": 26,
+   "nums": [
+    12,
+    2,
+    4,
+    6
+   ],
+   "target": 30,
+   "ops": "+-*/",
+   "int_only": true,
+   "no_neg": true,
+   "difficulty": 58.1,
+   "target_difficulty": 58.0,
+   "ways": 5,
+   "dead_ratio": 0.773,
+   "bot_win": 0.0068,
+   "needs_fraction": false,
+   "needs_division": false
+  },
+  {
+   "id": 27,
+   "nums": [
+    7,
+    12,
+    8,
+    5
+   ],
+   "target": 21,
+   "ops": "-*/",
+   "int_only": false,
+   "no_neg": true,
+   "difficulty": 68.1,
+   "target_difficulty": 68.0,
+   "ways": 2,
+   "dead_ratio": 0.958,
+   "bot_win": 0.0017,
+   "needs_fraction": false,
+   "needs_division": false
+  },
+  {
+   "id": 28,
+   "nums": [
+    9,
+    12,
+    2,
+    1
+   ],
+   "target": 16,
+   "ops": "+*/",
+   "int_only": false,
+   "no_neg": true,
+   "difficulty": 69.9,
+   "target_difficulty": 70.0,
+   "ways": 4,
+   "dead_ratio": 0.895,
+   "bot_win": 0.0035,
+   "needs_fraction": false,
+   "needs_division": true
+  },
+  {
+   "id": 29,
+   "nums": [
+    7,
+    2,
+    1,
+    7
+   ],
+   "target": 9,
+   "ops": "+-*",
+   "int_only": false,
+   "no_neg": true,
+   "difficulty": 72.2,
+   "target_difficulty": 72.0,
+   "ways": 1,
+   "dead_ratio": 0.909,
+   "bot_win": 0.0039,
+   "needs_fraction": false,
+   "needs_division": false
+  },
+  {
+   "id": 30,
+   "nums": [
+    5,
+    6,
+    2,
+    11
+   ],
+   "target": 30,
+   "ops": "+-*/",
+   "int_only": false,
+   "no_neg": false,
+   "difficulty": 84.0,
+   "target_difficulty": 86.0,
+   "ways": 2,
+   "dead_ratio": 0.944,
+   "bot_win": 0.0005,
+   "needs_fraction": true,
+   "needs_division": true
+  }
+ ]
+}
